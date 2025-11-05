@@ -1,0 +1,122 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+pytestCache/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+*.code-workspace
+
+# Mypy / Pyre / Ruff
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.ruff_cache/
+
+# Django / Flask / FastAPI
+*.log
+local_settings.py
+db.sqlite3
+instance/
+.webassets-cache
+__pypackages__/
+
+# Pydantic
+.pydantic/
+
+# Sphinx docs
+docs/_build/
+
+# mkdocs
+/site
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache
+*.log
+*.tmp
+*.temp
+
+# Optional: Jupyter environment
+.ipynb_checkpoints/
+jupyter_env/
+
+# Poetry
+poetry.lock
+.poetry/
+
+# Hatch
+.hatch/
+
+# Pyenv
+.python-version
+
+# Spyder
+.spyproject
+
+# Rope
+.ropeproject
